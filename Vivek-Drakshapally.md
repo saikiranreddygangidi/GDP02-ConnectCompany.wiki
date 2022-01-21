@@ -1,2 +1,2 @@
 ### Thursday, January 20, 2022
-- Worked on Post login API development
+- Worked on Post login API development.
