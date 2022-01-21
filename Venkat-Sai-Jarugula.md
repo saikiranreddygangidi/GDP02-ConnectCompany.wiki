@@ -1,1 +1,1 @@
-- Welcome to my repo.
+- Learning to write Schema for the Backend Structure.
