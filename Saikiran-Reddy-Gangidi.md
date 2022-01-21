@@ -1,4 +1,4 @@
-### January 20, 2022, Thursday
+### Thursday, January 20, 2022
 - I started the research on the best encryption method.
-### January 19,2020  Wednesday
+###  Wednesday, January 19, 2022 
 - I created my GitHub for our project.
