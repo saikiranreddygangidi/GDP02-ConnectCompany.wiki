@@ -1,5 +1,5 @@
 ### Monday, January 24,2022
-- Started working on the Flow Diagram of the Project.
+- I have started working on the Flow Diagram of the Project.
 
 ### Thursday, January 20, 2022
 - Created the Wiki Page.
