@@ -1,5 +1,5 @@
 ## Monday, January 24, 2022
-- created account in auth0. And trying to learn and integrate auth0 to our project
+- Created account in auth0. And trying to learn and integrate auth0 to our project.
 ## Sunday, January 23, 2022
 - Started learning crypto js security.
 ## Friday, January 21, 2022
