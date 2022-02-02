@@ -1,3 +1,15 @@
+### Tuesday, February 1, 2022
+- Worked on the User Schema and database in vue
+- Learned how to create attributes with specifications of size and other things
+
+### Monday, January 31, 2022
+- Worked on the AdminDashboard vue page
+- worked on how Axios will work and implemented in the admin dashboard webpage
+
+### Friday, January 28, 2022
+- Worked on the route design file
+- Created how to create the style and script in vue file and worked on welcome.vue
+
 ### Thursday, January 27, 2022
 - Created the frontend and backend starter code by following the documentation
 - created the welcome page without style but implemented a route to it for navigation
