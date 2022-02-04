@@ -1,6 +1,6 @@
 ### Friday, February 04,2022
--- Created and Worked on the Company User Dashboard.
--- Developed the Template Part for Company User Dashboard.
+- Created and Worked on the Company User Dashboard.
+- Developed the Template Part for Company User Dashboard.
 
 ### Wednesday, February 02,2022
 - Worked on Axios, and created the template for Login Page.
