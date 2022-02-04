@@ -1,3 +1,10 @@
+### Wednesday, February 02,2022
+- Worked on Axios, and created the template for Login Page.
+- Created the Style and Script for the Login Page.
+
+### Tuesday, February 01,2022
+- Worked on the crypto js which is used for encryption and decryption.
+
 ### Monday, January 24,2022
 - I have started learning how to create web pages in Vue js.
 
