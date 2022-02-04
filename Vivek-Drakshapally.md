@@ -1,9 +1,16 @@
+### Friday, February 04,2022
+-- Created and Worked on the Company User Dashboard.
+-- Developed the Template Part for Company User Dashboard.
+
 ### Wednesday, February 02,2022
 - Worked on Axios, and created the template for Login Page.
 - Created the Style and Script for the Login Page.
 
 ### Tuesday, February 01,2022
 - Worked on the crypto js which is used for encryption and decryption.
+
+### Friday, January 28,2022
+- Learned How to Write the template Part for vue.
 
 ### Monday, January 24,2022
 - I have started learning how to create web pages in Vue js.
