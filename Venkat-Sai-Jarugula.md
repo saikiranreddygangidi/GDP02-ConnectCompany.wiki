@@ -1,4 +1,6 @@
-## Wednesday, February 4, 2022
+## Monday, February 7, 2022
+- Added staging part in stage management
+## Friday, February 4, 2022
 - Added CSS to the register page
 ## Wednesday, February 2, 2022
 - Added methods to register in script tag
