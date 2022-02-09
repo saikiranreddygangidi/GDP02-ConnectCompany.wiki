@@ -1,3 +1,6 @@
+### Friday, February 07,2022
+-created Authcontroller, created register API with validation and code to send data.
+
 ### Friday, February 04,2022
 - Created and Worked on the Company User Dashboard.
 - Developed the Template Part for Company User Dashboard.
