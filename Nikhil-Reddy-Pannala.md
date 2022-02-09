@@ -1,3 +1,11 @@
+## Monday, February 07, 2022
+- I have updated the login API with crypto encryption and generated a JWT token.
+## Friday, February 04, 2022
+- I have created the login API without implementing encryption of the password. 
+## Monday, January 31, 2022
+- I have worked on Axios and implemented the script and style part of the user dashboard template.
+## Friday, January 28, 2022
+- I have created a user dashboard template.
 ## Monday, January 24, 2022
 - I have used Auth0 for user authentication in a basic nodeJs application.
 ## Sunday, January 23, 2022
