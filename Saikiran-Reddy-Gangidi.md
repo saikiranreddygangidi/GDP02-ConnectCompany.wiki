@@ -1,3 +1,25 @@
+### Tuesday, February 8, 2022
+- Created the basic structure of the Header file which display on top of every webpage
+- Created the Footer file which uses basic information about copyright and other things.
+
+### Monday, February 7, 2022
+- Created the state folder and completed the configuration for state management.
+- added configuration frontend Vue.js application 
+- learned how to write the configuration.
+
+### Friday, February 4, 2022
+- Worked on the state management in vue.
+- Learned about what is state, action, Mutation also how to implement them.
+
+### Thursday, February 3, 2022
+- Created an API getAllCompanies which displays all company's details.
+- Create static data for all company's details.
+
+### Wednesday, February 2, 2022
+- Created an AdminController in adonis 
+- Learned what is controller in adonis and how to create it.
+- Learned different commands to create the different controllers.
+
 ### Tuesday, February 1, 2022
 - Worked on the User Schema and database in vue
 - Learned how to create attributes with specifications of size and other things
