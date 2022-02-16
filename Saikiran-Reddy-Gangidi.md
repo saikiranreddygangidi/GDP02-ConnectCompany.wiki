@@ -1,3 +1,20 @@
+### Friday, February 14, 2022
+
+- Worked on the admin dashboard and completed the template part of the adminDashboard.
+
+### Friday, February 11, 2022
+- Learned how to write the API for the operation of retrieving data from the database.
+- Created an API with the enrolled events which gives all enrolled events for a particular user.
+
+### Thursday, February 10, 2022
+- Updated the schema for the company table with all the required attributes.
+- Create the controller of the users where all the operations are performed that is userController.
+
+### Wednesday, February 9, 2022
+- Created the schema for the company table
+- Learned how to relate a table with another table in the schema.
+- Learned different attributes present in the schema configuration for a table.
+
 ### Tuesday, February 8, 2022
 - Created the basic structure of the Header file which display on top of every webpage
 - Created the Footer file which uses basic information about copyright and other things.
@@ -13,7 +30,7 @@
 
 ### Thursday, February 3, 2022
 - Created an API getAllCompanies which displays all company's details.
-- Create static data for all company's details.
+-Create static data for all company's details.
 
 ### Wednesday, February 2, 2022
 - Created an AdminController in adonis 
