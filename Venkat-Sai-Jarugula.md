@@ -1,3 +1,18 @@
+
+## Wednesday, February 23, 2022
+- updated companyUserDashboard with script part. So, that we can interact with the backend.
+## Monday, February 21, 2022
+- updated the EventSeeder.js with the sample data to test the application.
+## Friday, February 18, 2022
+- Added method in CompanyUserController to get all events by UID
+## Wednesday, February 16, 2022
+- Incorporated Static Security Tools Synk 
+## Monday, February 14, 2022
+- Incorporated Static Analysis Tools Codacy
+## Friday, February 11, 2022
+- added the template part in updatePassword.vue
+## Wednesday, February 9, 2022
+- Added UI part in the addCompany.vue
 ## Monday, February 7, 2022
 - Added staging part in stage management
 ## Friday, February 4, 2022
