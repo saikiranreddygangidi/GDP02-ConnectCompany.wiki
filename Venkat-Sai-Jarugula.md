@@ -1,4 +1,7 @@
-
+## Monday, February 28, 2022
+updated the CompanyUserDashBoard.vue with logout method
+## Friday, February 25, 2022
+updated the CompanyUserDashBoard.vue with savePost method
 ## Wednesday, February 23, 2022
 - updated companyUserDashboard with script part. So, that we can interact with the backend.
 ## Monday, February 21, 2022
