@@ -1,3 +1,9 @@
+## Monday, February 14, 2022
+- I have added the script part for addCompanyVue page.
+## Friday, February 11, 2022
+- I have added the subscription API.
+## Wednesday, February 09, 2022
+- I have added API for the unenrolled events.
 ## Monday, February 07, 2022
 - I have updated the login API with crypto encryption and generated a JWT token.
 ## Friday, February 04, 2022
