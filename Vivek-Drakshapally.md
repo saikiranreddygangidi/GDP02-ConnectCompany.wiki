@@ -1,3 +1,11 @@
+### Wednesday, February 23,2022
+- Created API to get all Events for Company Users.
+- Created a Seeded file for User Schema for giving Sample Data.
+
+### Sunday, February 13,2022
+- Added the Admin Controller with API functionality which is used to get all the Companies.
+- Created the Logout vue
+
 ### Friday, February 07,2022
 - Created Authcontroller, created register API with validation and code to send data.
 
