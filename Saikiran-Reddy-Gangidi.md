@@ -1,3 +1,18 @@
+### Friday, February 20, 2022
+- Updated event schema with all the attributes in relation to all the other tables and important information.
+
+### Thursday, February 19, 2022
+- Created Event Schema table which is used to store the event details.
+
+### Wednesday, February 18, 2022
+- added the action YAML file which is prettier whenever the push or pull is done.
+
+### Tuesday, February 17, 2022
+- added the seeder file and create static data for the Companies table.
+
+### Monday, February 16, 2022
+- Updated Admin dashboard template with respective field and action need to work on the script.
+
 ### Friday, February 14, 2022
 
 - Worked on the admin dashboard and completed the template part of the adminDashboard.
