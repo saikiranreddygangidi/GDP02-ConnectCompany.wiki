@@ -1,19 +1,43 @@
-### Friday, February 20, 2022
+### Monday, March 7, 2022
+- updated app.vue with some required attributes and updated with created mutations
+
+### Thursday, March 3, 2022
+- updated the companyUserController with add company major API for adding the company with dynamic data which actually stores in databases
+
+### Wednesday, March 2, 2022
+- updated the companyUserController with add company major API for adding the company with static data and worked with postman and data is successfully retrieved.
+
+### Tuesday, March 1, 2022
+- added backend API for the major authorization and major other API's
+
+### Monday, February 28, 2022
+- Created add event vue file with adding the vue file.
+
+### Friday, February 25, 2022
+- Updated the route.js file with authorization routing with some other components.
+
+### Thursday, February 24, 2022
+- added all the routing in the front end (vue.js).
+
+### Wednesday, February 23, 2022
+- Created the CompanyUserController file which is used for CompanyUser for doing performing different operations.
+
+### Tuesday, February 22, 2022
 - Updated event schema with all the attributes in relation to all the other tables and important information.
 
-### Thursday, February 19, 2022
+### Monday, February 21, 2022
 - Created Event Schema table which is used to store the event details.
 
-### Wednesday, February 18, 2022
+### Friday, February 18, 2022
 - added the action YAML file which is prettier whenever the push or pull is done.
 
-### Tuesday, February 17, 2022
+### Thursday, February 17, 2022
 - added the seeder file and create static data for the Companies table.
 
-### Monday, February 16, 2022
+### Wednesday, February 16, 2022
 - Updated Admin dashboard template with respective field and action need to work on the script.
 
-### Friday, February 14, 2022
+### monday, February 14, 2022
 
 - Worked on the admin dashboard and completed the template part of the adminDashboard.
 
