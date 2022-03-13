@@ -1,3 +1,5 @@
+## Wednesday, March 2, 2022
+Updated the base url in main.js
 ## Monday, February 28, 2022
 updated the CompanyUserDashBoard.vue with logout method
 ## Friday, February 25, 2022
