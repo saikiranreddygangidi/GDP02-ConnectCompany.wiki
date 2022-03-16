@@ -1,3 +1,12 @@
+### Tuesday, March 08,2022
+- Updated getCompanyDetails api method which retrieves all company details with eventid.
+- Updated getCompanyDetailsByUID api method which retrieves all company details with userid.
+
+### Saturday, March 05,2022
+- Created the Migration for the Subscription Table.
+- Updated the Subscription table schema relation with User and Event.
+- Updated the main js file with bootstrap file package and added different components.
+
 ### Wednesday, February 23,2022
 - Created API to get all Events for Company Users.
 - Created a Seeded file for User Schema for giving Sample Data.
