@@ -1,3 +1,19 @@
+## Monday, March 14, 2022
+- Updated usercontroller with modified APIs.
+## Friday, March 11, 2022
+- Added all the get and post requests.
+## Friday, March 04, 2022
+- Updated the css in app.vue
+## Wednesday, March 02, 2022
+- Added register, login, and all get events in routes.
+## Wednesday, February 23, 2022
+- Updated the logout method
+## Monday, February 21, 2022
+- Updated the template part of the adminDashboard.
+## Friday, February 18, 2022
+- Updated CompanyUserController to get all events by UID.
+## Wednesday, February 16, 2022
+- Implemented GitHub actions.
 ## Monday, February 14, 2022
 - I have added the script part for addCompanyVue page.
 ## Friday, February 11, 2022
