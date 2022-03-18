@@ -1,3 +1,18 @@
+### Thursday, March 14, 2022
+- worked on the addcompany.vue and updated template part of addcompany
+https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/83d094209259cb2c230ffc788259004ed7353765
+
+### Thursday, March 10, 2022
+- worked on the footer.vue styling and script part and worked on router-view
+https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/237baa050dbeae79f0147c523bedbc1dd49d7d4d
+
+### Wednesday, March 9, 2022
+- worked on the footer part and tried to complete the template part on the footer.vue
+
+### Tuesday, March 8, 2022
+- worked and updated the add company different part and implemented the different actions required for adding the new company 
+https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/b217b53c9d45b507489e833f3d56966552ec8747
+
 ### Monday, March 7, 2022
 - updated app.vue with some required attributes and updated with created mutations
 
