@@ -15,42 +15,60 @@ https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/b217b53c9d45
 
 ### Monday, March 7, 2022
 - updated app.vue with some required attributes and updated with created mutations
+https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/055d8d0c2da24f05304c9f9284c31467e69d0e20
 
 ### Thursday, March 3, 2022
 - updated the companyUserController with add company major API for adding the company with dynamic data which actually stores in databases
+https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/9243ea1e5ae909f51c09bb880669b0767afebdc3
 
 ### Wednesday, March 2, 2022
 - updated the companyUserController with add company major API for adding the company with static data and worked with postman and data is successfully retrieved.
 
 ### Tuesday, March 1, 2022
 - added backend API for the major authorization and major other API's
+https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/213388d215e388e96d783a06f1740f92b16afe01
+
 
 ### Monday, February 28, 2022
 - Created add event vue file with adding the vue file.
+https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/9ada097029ce7005306d39e2384ea31a154f0511
+
 
 ### Friday, February 25, 2022
 - Updated the route.js file with authorization routing with some other components.
+https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/3aa1c99ea99e7d94e90a5904ddea5624bfa2850a
+
 
 ### Thursday, February 24, 2022
 - added all the routing in the front end (vue.js).
 
 ### Wednesday, February 23, 2022
 - Created the CompanyUserController file which is used for CompanyUser for doing performing different operations.
+https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/41d11e5526d64259dda240d9d649d95966c08fdf
+
 
 ### Tuesday, February 22, 2022
 - Updated event schema with all the attributes in relation to all the other tables and important information.
+https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/4b63f2e42abc7bd7a42ec95a5bc6db5d1fd2bdb1
 
 ### Monday, February 21, 2022
 - Created Event Schema table which is used to store the event details.
+https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/89feee8b13145ccc23398484ce03c894532bd4ef
+
 
 ### Friday, February 18, 2022
 - added the action YAML file which is prettier whenever the push or pull is done.
+https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/b19e4a83dc0c201830fdd04dc9e013f516056952
 
 ### Thursday, February 17, 2022
 - added the seeder file and create static data for the Companies table.
+https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/d48fa7cdfe95b6c10408f7de5ef4078425a3f2dd
+
 
 ### Wednesday, February 16, 2022
 - Updated Admin dashboard template with respective field and action need to work on the script.
+https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/3f64c3608278e2a7962d51af20a07d21c1a4e620
+
 
 ### monday, February 14, 2022
 
@@ -59,6 +77,7 @@ https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/b217b53c9d45
 ### Friday, February 11, 2022
 - Learned how to write the API for the operation of retrieving data from the database.
 - Created an API with the enrolled events which gives all enrolled events for a particular user.
+https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/e5371d9d8a8d489d9b1281eba9ef2b4f812b9f06
 
 ### Thursday, February 10, 2022
 - Updated the schema for the company table with all the required attributes.
