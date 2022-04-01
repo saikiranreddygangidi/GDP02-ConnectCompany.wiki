@@ -1,4 +1,58 @@
-### Thursday, March 14, 2022
+### Friday,April 1,2022
+- Added the test files which cover the test coverage for files home.vue , register.vue, updatePassword.vue 
+
+https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/8bb2601b5ed9d63eafade11d9f9f2bd1951f4230
+
+### Sunday,March 27,2022
+
+- created and updated test coverage for companyuserDashboard
+https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/82831e1a5f3aa1e6f2d1c611226281590b468f3d
+
+- Updated Readme with some changes
+https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/4bee31c909883a1a344133abd346e119a05bfca1
+
+- updated documentation for every method in the login vue file
+https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/9176b114e995104a805ffd210dd01a243ad8748c
+
+- added the template part in the addevent vue file
+https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/76c79ac9e4f98d6cd9c6c8bf84abe05464450676
+
+- updated the footer with all the links required for all application
+https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/d946e3492177b3ede0fe1ddcb23f0d81c4cfd1ac
+
+- updated the token file with mutations and actions
+https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/40ae7114c3371de6b2a9c7ad602406e4bde87ba2
+
+### Friday, March 25,2022
+- Updated Readme with all the required links 
+
+### Tuesday, March 22,2022
+- Worked on the documentation of the application 
+https://github.com/saikiranreddygangidi/vuese-connectcompany
+
+
+### Monday, March 21, 2022
+- Worked on the deployment and worked on the swagger and test coverage 
+https://github.com/saikiranreddygangidi/swagger-github-pages
+https://github.com/saikiranreddygangidi/jest-testcoverage-connectcompany
+
+### Friday, March 18, 2022
+- Learned how to create test coverage and learn different commands on how to do it.
+
+
+### Thursday, March 17, 2022
+- added all the template parts of userDashboard where added all the required parts for viewing data from the backend
+https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/83d094209259cb2c230ffc788259004ed7353765
+
+### Wednesday, March 16, 2022
+- update the header part with the code with necassary styling and script
+https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/237baa050dbeae79f0147c523bedbc1dd49d7d4d
+
+### Tuesday, March 15, 2022
+- Updated addCompany File with all the requirements routers
+https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/b217b53c9d45b507489e833f3d56966552ec8747
+
+### Monday, March 14, 2022
 - worked on the addcompany.vue and updated template part of addcompany
 https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/83d094209259cb2c230ffc788259004ed7353765
 
