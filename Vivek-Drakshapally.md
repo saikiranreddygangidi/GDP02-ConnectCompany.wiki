@@ -1,8 +1,14 @@
+### Monday, March 21,2022
+- Learned about the test Coverage.
+
 
 ### Friday, March 18,2022
 - Updated Header.vue of the application.
 - Updated the CompanyUSerController.js with API's like Add commit,get all enrolled events and get all unenrolled events.
 - Updated the Login API
+
+## Wednesday, March 16,2022
+- Worked on Documentation of the application.
 
 ### Tuesday, March 08,2022
 - Updated getCompanyDetails api method which retrieves all company details with eventid.
