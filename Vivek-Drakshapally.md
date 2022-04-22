@@ -1,3 +1,9 @@
+
+### Friday, March 18,2022
+- Updated Header.vue of the application.
+- Updated the CompanyUSerController.js with API's like Add commit,get all enrolled events and get all unenrolled events.
+- Updated the Login API
+
 ### Tuesday, March 08,2022
 - Updated getCompanyDetails api method which retrieves all company details with eventid.
 - Updated getCompanyDetailsByUID api method which retrieves all company details with userid.
