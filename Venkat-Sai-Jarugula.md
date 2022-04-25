@@ -103,6 +103,7 @@ https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/7625fb23c8db
 - Created register.vue file in views folder and started to design register form.
 
 https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/ac30993583f4ce7e8cebeaaafcc3462f7390a36b
+
 ## Monday, January 24, 2022
 - Created account in auth0. And trying to learn and integrate auth0 to our project.
 
