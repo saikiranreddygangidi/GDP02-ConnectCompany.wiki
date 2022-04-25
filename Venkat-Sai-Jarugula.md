@@ -1,16 +1,20 @@
 
 ## Wednesday, March 30, 2022
 Added test coverage file for addCompany.vue <br>
-https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/153e85ebc0f56a541f4e8c12c0eead416470eed7
+https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/153e85ebc0f56a541f4e8c12c0eead416470eed7 
+
 ## Monday, March 28, 2022
 Added the comments for every method in addCompany.vue for documentation<br>
 https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/9daacd7a223b19a423f3b38f1a3c5d2348df44bd
+
 ## Friday, March 25, 2022
 Added style part in loginGithub.vue<br>
 https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/3b0a7045dd5a4bbbc17e22527f91248b2504fac3
+
 ## Wednesday, March 23, 2022
 Added script part in loginWithGithub.vue<br>
 https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/29c28338fc6cd320d282a484c51355a6b26f6503
+
 ## Monday, March 21, 2022
 Created the file loginWithGithub.vue<br>
 https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/82b778ed3095462896b1f842ccd279dc4c00bc68<br>
