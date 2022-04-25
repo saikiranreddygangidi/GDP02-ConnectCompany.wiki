@@ -67,6 +67,7 @@ https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/36e2c396b465
 - Added method in CompanyUserController to get all events by UID
 
 https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/700fb2f6b0a6a13055c13e6501de4483c1fda953
+
 ## Wednesday, February 16, 2022
 - Incorporated Static Security Tools Synk 
 ## Monday, February 14, 2022
