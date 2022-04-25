@@ -24,14 +24,12 @@ https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/1ab3eef0fe1d
 
 ## Friday, March 18, 2022
 code clean up and added styling in the adminDashBoard.vue in adminDashboard.vue<br>
-
 https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/ba11d25b6b9c685766d0a022b62df73985600ecb <br>
 https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/2ad1079d8aa6e31d3495246a4bc376612b1a5eff 
 
 
 ## Wednesday, March 16, 2022
 Added openCompany method in adminDashboard.vue to get company details by id
-
 https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/b0f4e143f34d2baae0bcf6a8d3b55cc94d9ac8d6
 ## Monday, March 14, 2022
 Added getAllEvents method in adminDashboard.vue to get all events
