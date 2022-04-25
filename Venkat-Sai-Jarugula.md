@@ -70,6 +70,7 @@ https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/700fb2f6b0a6
 
 ## Wednesday, February 16, 2022
 - Incorporated Static Security Tools Synk 
+
 ## Monday, February 14, 2022
 - Incorporated Static Analysis Tools Codacy
 ## Friday, February 11, 2022
