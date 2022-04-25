@@ -73,6 +73,7 @@ https://github.com/saikiranreddygangidi/GDP02-ConnectCompany/commit/700fb2f6b0a6
 
 ## Monday, February 14, 2022
 - Incorporated Static Analysis Tools Codacy
+
 ## Friday, February 11, 2022
 - added the template part in updatePassword.vue
 
